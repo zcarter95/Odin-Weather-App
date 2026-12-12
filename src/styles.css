@@ -1,4 +1,57 @@
 /* styles.css */
 body {
-  background-color: rebeccapurple;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #02040a, #141e30);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  padding: 32px;
+  gap: 16px;
+  margin-left: 300px;
+  margin-right: 300px;
+}
+
+button {
+  background-color: #2e436b;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+}
+
+.current-weather-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: 32px;
+  background-color: #1c2942;
+  border-radius: 8px;
+  align-self: stretch;
+}
+
+.current-weather-box .sub-info-box {
+  display: flex;
+  flex-direction: row;
+  padding: 32px;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.small-box {
+  background-color: #2e436b;
+  padding: 16px;
+  border-radius: 8px;
+  width: 64px;
+  min-width: 64px;
+}
+
+.forecast {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-self: stretch;
+  justify-content: center;
+  flex-wrap: wrap;
 }
