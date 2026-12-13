@@ -6,77 +6,89 @@
     <title>Weather App</title>
   </head>
   <body>
-    <div class="header"><h1>Weather</h1></div>
-    <div class="search-bar">
-      <form>
-        <input type="search" name="search" />
-        <button type="submit">Search</button>
-      </form>
-    </div>
-    <div class="current-weather-box">
-      <div id="location">Medford, OR, United States</div>
-      <div id="icon">☁️</div>
-      <div id="temp">45°F</div>
-      <div id="conditions">Rain, Overcast</div>
-      <div class="sub-info-box">
-        <div class="small-box" id="feels-like">
-          <div>Feels like</div>
-          <div id="feels-like-text">45°F</div>
+    <div class="app">
+      <div class="header"><h1>Weather</h1></div>
+      <div class="search-bar">
+        <form>
+          <input
+            type="search"
+            name="search"
+            class="search-field search-area"
+            placeholder="Search for a city"
+          />
+          <button type="submit" class="search-button search-area">
+            Search
+          </button>
+        </form>
+      </div>
+      <div class="current-weather-box">
+        <div id="location">Medford, OR, United States</div>
+        <div id="icon">☁️</div>
+        <div id="temp">45°F</div>
+        <div id="conditions">Rain, Overcast</div>
+        <div class="sub-info-box">
+          <div class="small-box" id="feels-like">
+            <div class="title">Feels like</div>
+            <div id="feels-like-text">45°F</div>
+          </div>
+          <div class="small-box" id="humidity">
+            <div class="title">Humidity</div>
+            <div id="humidity-text">66%</div>
+          </div>
+          <div class="small-box" id="wind">
+            <div class="title">Wind</div>
+            <div id="wind-text">3 mph</div>
+          </div>
         </div>
-        <div class="small-box" id="humidity">
-          <div>Humidity</div>
-          <div id="humidity-text">66%</div>
+      </div>
+      <div class="forecast">
+        <div class="small-box">
+          <div class="title">Today</div>
+          <div class="icon">☀️</div>
+          <div class="temp-high">45F</div>
+          <div class="temp-low">34F</div>
         </div>
-        <div class="small-box" id="wind">
-          <div>Wind</div>
-          <div id="wind-text">3 mph</div>
+        <div class="small-box">
+          <div class="title">Sat</div>
+          <div class="icon">☀️</div>
+          <div class="temp-high">45F</div>
+          <div class="temp-low">34F</div>
+        </div>
+        <div class="small-box">
+          <div class="title">Sun</div>
+          <div class="icon">☀️</div>
+          <div class="temp-high">45F</div>
+          <div class="temp-low">34F</div>
+        </div>
+        <div class="small-box">
+          <div class="title">Mon</div>
+          <div class="icon">☀️</div>
+          <div class="temp-high">45F</div>
+          <div class="temp-low">34F</div>
+        </div>
+        <div class="small-box">
+          <div class="title">Tue</div>
+          <div class="icon">☀️</div>
+          <div class="temp-high">45F</div>
+          <div class="temp-low">34F</div>
+        </div>
+        <div class="small-box">
+          <div class="title">Wed</div>
+          <div class="icon">☀️</div>
+          <div class="temp-high">45F</div>
+          <div class="temp-low">34F</div>
+        </div>
+        <div class="small-box">
+          <div class="title">Thu</div>
+          <div class="icon">☀️</div>
+          <div class="temp-high">45F</div>
+          <div class="temp-low">34F</div>
         </div>
       </div>
+      <footer>
+        Weather data by "
+        <a href="https://www.visualcrossing.com/">Visual Crossing</a>
+      </footer>
     </div>
-    <div class="forecast">
-      <div class="small-box">
-        <div class="date">Today</div>
-        <div class="icon"></div>
-        <div class="temp-high">45F</div>
-        <div class="temp-low">34F</div>
-      </div>
-      <div class="small-box">
-        <div class="date">Sat</div>
-        <div class="icon"></div>
-        <div class="temp-high">45F</div>
-        <div class="temp-low">34F</div>
-      </div>
-      <div class="small-box">
-        <div class="date">Sun</div>
-        <div class="icon"></div>
-        <div class="temp-high">45F</div>
-        <div class="temp-low">34F</div>
-      </div>
-      <div class="small-box">
-        <div class="date">Mon</div>
-        <div class="icon"></div>
-        <div class="temp-high">45F</div>
-        <div class="temp-low">34F</div>
-      </div>
-      <div class="small-box">
-        <div class="date">Tue</div>
-        <div class="icon"></div>
-        <div class="temp-high">45F</div>
-        <div class="temp-low">34F</div>
-      </div>
-      <div class="small-box">
-        <div class="date">Wed</div>
-        <div class="icon"></div>
-        <div class="temp-high">45F</div>
-        <div class="temp-low">34F</div>
-      </div>
-      <div class="small-box">
-        <div class="date">Thu</div>
-        <div class="icon"></div>
-        <div class="temp-high">45F</div>
-        <div class="temp-low">34F</div>
-      </div>
-    </div>
-    <p></p>
   </body>
 </html>
