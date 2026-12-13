@@ -15,9 +15,10 @@ export default class UI {
   }
 
   updateCurrentWeather(weather) {
+    document.body.dataset.theme = weather.icon;
     this.elements.location.textContent = weather.address;
     this.elements.icon.textContent = Icons.getIcon(weather.icon);
-    this.elements.temperature.textContent = weather.temperature;
+    this.elements.temperature.textContent = `${weather.temperature}°F`;
     this.elements.conditions.textContent = weather.conditions;
     this.elements.feelsLike.textContent = weather.feelsLike;
     this.elements.humidity.textContent = weather.humidity;
@@ -35,8 +36,8 @@ export default class UI {
         weekday: "short",
       });
       icon.textContent = Icons.getIcon(forecastDay.icon);
-      high.textContent = forecastDay.tempMax;
-      low.textContent = forecastDay.tempMin;
+      high.textContent = `${forecastDay.tempMax}°F`;
+      low.textContent = `${forecastDay.tempMin}°F`;
     }
   }
 }

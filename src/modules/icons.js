@@ -5,7 +5,7 @@ const icons = {
   wind: "💨",
   cloudy: "☁️",
   "partly-cloudy-day": "⛅",
-  "partly-cloud-night": "☁️",
+  "partly-cloudy-night": "☁️",
   "clear-day": "☀️",
   "clear-night": "🌙",
 };
