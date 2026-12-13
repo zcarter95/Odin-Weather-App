@@ -1,20 +1,23 @@
 export default class Weather {
-  async GetCurrentWeather(location) {
+  async getCurrentWeather(location) {
     const url = new URL(
       `https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/${encodeURIComponent(location)}?include=current`,
     );
-    try {
-      const response = await fetch(url);
-      const responseJson = await response.json();
-      console.log(BuildWeatherObject(responseJson));
-      return BuildWeatherObject(responseJson);
-    } catch (error) {
-      return error;
+
+    const response = await fetch(url);
+    const responseJson = await response.json();
+    console.log(`Status: ${response.status}`);
+    console.log(buildWeatherObject(responseJson));
+
+    if (!response.ok) {
+      throw new Error(`Weather request failed: ${response.status}`);
     }
+
+    return buildWeatherObject(responseJson);
   }
 }
 
-function BuildWeatherObject(apiResponse) {
+function buildWeatherObject(apiResponse) {
   return {
     address: apiResponse.address,
     conditions: apiResponse.currentConditions.conditions,

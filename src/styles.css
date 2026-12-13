@@ -152,6 +152,23 @@ button {
   min-width: 0;
 }
 
+#error {
+  color: white;
+  background-color: darkred;
+  margin: 16px auto;
+  align-self: stretch;
+  border-radius: 32px;
+  font-size: 18px;
+  padding: 8px;
+  max-width: 400px;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+#error.hidden {
+  display: none;
+}
+
 .current-weather-box {
   display: flex;
   flex-direction: column;

@@ -11,7 +11,7 @@ const cButton = document.querySelector("#c-button");
 const ui = new UI(document.querySelector(".app"));
 const weather = new Weather();
 
-const currentWeather = await weather.GetCurrentWeather("London");
+var currentWeather = await weather.getCurrentWeather("London");
 ui.updateCurrentWeather(currentWeather);
 
 form.addEventListener("submit", async (event) => {
@@ -20,16 +20,22 @@ form.addEventListener("submit", async (event) => {
   const data = Object.fromEntries(formData.entries());
   const location = data.search;
 
-  const currentWeather = await weather.GetCurrentWeather(location);
-  ui.updateCurrentWeather(currentWeather);
+  try {
+    currentWeather = await weather.getCurrentWeather(location);
+    ui.updateCurrentWeather(currentWeather);
+  } catch {
+    ui.showError(location);
+  }
 });
 
 fButton.addEventListener("click", (event) => {
   event.currentTarget.classList.add("selected");
   cButton.classList.remove("selected");
+  ui.updateUnit(currentWeather);
 });
 
 cButton.addEventListener("click", (event) => {
   event.currentTarget.classList.add("selected");
   fButton.classList.remove("selected");
+  ui.updateUnit(currentWeather);
 });

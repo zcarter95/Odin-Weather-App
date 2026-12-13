@@ -9,7 +9,7 @@
     <div class="app">
       <div class="header"><h1>Weather</h1></div>
       <div class="toggle">
-        <button id="f-button">°F</button>
+        <button id="f-button" class="selected">°F</button>
         <button id="c-button">°C</button>
       </div>
       <div class="search-bar">
@@ -24,6 +24,7 @@
             Search
           </button>
         </form>
+        <div id="error" class="hidden"></div>
       </div>
       <div class="current-weather-box">
         <div id="location">Medford, OR, United States</div>
